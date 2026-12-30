@@ -1,0 +1,17 @@
+{
+ "name": "rob4_irasim",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the present frame repeated",
+ "metric": "val PSNR of 8 future frames (dB)",
+ "value": 31.3136,
+ "chance": 22.6854,
+ "first10_loss": 0.27046,
+ "last10_loss": 0.02293,
+ "gpu_h": 0.253,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 08:48",
+ "notes": "IRASim (Zhu et al. 2024): diffusion transformer over the video latents, every frame conditioned on its own action (frame-level adaptive normalisation); present frame repeated 22.69 dB, tokenizer alone 40.05 dB; 14.4 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
